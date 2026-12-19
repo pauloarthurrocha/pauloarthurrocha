@@ -4,7 +4,7 @@
   <h1>Hi there, I'm Paulo Arthur Rocha 👋</h1>
   <p>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=4000&pause=1000&color=10B981&center=true&vCenter=true&width=500&lines=Cloud+%26+Platform+Engineer;AI-First+Builder;Distributed+Systems+Architect;Automating+with+Multi-LLM+Agents" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=4000&pause=1000&color=10B981&center=true&vCenter=true&width=500&lines=Cloud+%26+Platform+Engineer;AI-First+Builder;RAG+%26+Agentic+Systems;Automating+with+MCP+%26+Python" alt="Typing SVG" />
     </a>
   </p>
   <p>
@@ -21,12 +21,12 @@
 
 ### 🇺🇸 About Me
 
-I'm a **Cloud & Platform Engineer** with 7+ years of experience architecting mission-critical infrastructure and AI-augmented platforms. Coming from government telecom networks (OSPF, L2/L3) and physical-to-cloud migrations, I now build **scalable full-stack SaaS** and orchestrate multi-LLM workflows on self-hosted infrastructure. I ship systems that turn AI agents into reliable engineering teams.
+I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in mission-critical infrastructure, government networks, and applied AI. In R&D at the City Hall of João Pessoa (UMTI/INOVATEC-JP), I ship a municipal tourism **RAG assistant** (Python/FastAPI + PostgreSQL pgvector, 1,990 records from 18 public sources, OWASP LLM 13/13) and the **POLAN platform** (FastAPI/React, 18 ZTE OLTs, 593 public buildings, 1,201 Python + 310 frontend tests). Before that, I led the physical-to-cloud migration of a municipal public-health system to Oracle Cloud. I'm currently pursuing an **MBA in AI Engineering, Data Platform & LLMOps** (UNIESP, 2026–2027) and build agent workflows with MCP, context engineering, and deterministic guardrails.
 
 <details>
   <summary>🇧🇷 Ler em Português</summary>
   
-  Sou um **Engenheiro de Cloud e Plataforma** com mais de 7 anos de experiência arquitetando infraestrutura crítica e plataformas potencializadas por IA. Vindo de redes governamentais (OSPF, L2/L3) e migrações físico-nuvem, hoje construo **SaaS full-stack escaláveis** e organizo workflows multi-LLM em infraestrutura self-hosted. Meu foco é transformar agentes de IA em times de engenharia confiáveis.
+  Sou **Engenheiro de Cloud e Plataforma** (nível pleno) com mais de 7 anos de experiência em infraestrutura crítica, redes governamentais e IA aplicada. Em PD&I na Prefeitura de João Pessoa (UMTI/INOVATEC-JP), entrego um **assistente RAG** de turismo municipal (Python/FastAPI + PostgreSQL pgvector, 1.990 registros de 18 fontes públicas, OWASP LLM 13/13) e a **plataforma POLAN** (FastAPI/React, 18 OLTs ZTE, 593 prédios públicos, 1.201 testes Python + 310 de frontend). Antes, conduzi a migração físico-nuvem de um sistema municipal de saúde pública para a Oracle Cloud. Estou cursando **MBA em AI Engineering, Data Platform & LLMOps** (UNIESP, 2026–2027) e construo fluxos com agentes usando MCP, engenharia de contexto e guardrails deterministas.
 </details>
 
 ---
@@ -47,21 +47,25 @@ I'm a **Cloud & Platform Engineer** with 7+ years of experience architecting mis
 
 - ☁️ **[oci-platform-lab](https://github.com/pauloarthurrocha/oci-platform-lab)**: ARM64 dual-VPS OCI setup, Coolify, Docker, GitHub Actions CI/CD with security guard conditions.
 
-- ⚙️ **[n8n-ai-workflows](https://github.com/pauloarthurrocha/n8n-ai-workflows)**: Advanced n8n workflow orchestrations with AI agents — multi-LLM automation patterns in production.
+- ⚙️ **[n8n-ai-workflows](https://github.com/pauloarthurrocha/n8n-ai-workflows)**: n8n workflow orchestrations with AI agents — automation patterns and experiments.
 
-- 🧠 **[multi-llm-orchestration](https://github.com/pauloarthurrocha/multi-llm-orchestration)**: Patterns for multi-LLM workflows (Gemini + Claude Code + Perplexity + NotebookLM Context Kit) driving complex AI-assisted development.
+- 🧠 **[multi-llm-orchestration](https://github.com/pauloarthurrocha/multi-llm-orchestration)**: Patterns for multi-LLM workflows (Antigravity + Claude + OpenCode, MCP, context engineering) driving AI-assisted development.
 
 ---
 
 ### 🚀 What I'm Currently Building
 
-- 🕵️‍♂️ **ScrapeFlow** — Competitive ad intelligence platform.  
-  *(Stack: FastAPI, Next.js 16, PostgreSQL, pgvector, Redis, ARQ, Docker, OCI, Multi-LLM analysis)*  
-  > 🧠 *Production SaaS. Private repo, available for technical discussion under NDA.*
+- 🏛️ **SETUR-JP Tourism ChatBot & POLAN Platform** — Applied AI and network-operations platforms for municipal government (R&D).  
+  *(Stack: Python, FastAPI, PostgreSQL pgvector/pg_trgm, React, Zabbix/SNMP/MikroTik APIs, Docker)*
 
-- 💬 **Sistema-Whats** *(WIP)* — WhatsApp Sales Automation CRM for paid traffic (Meta Ads).  
-  *(Stack: Python, FastAPI, Evolution API, Gemini AI, n8n)*  
-  > 🤖 *Currently in development. Private repo. Features an intelligent funnel, sales sequence engine, and an AI agent for automated customer service.*
+- 💬 **Conversational Personal Finance AI Assistant** — Personal project in active use: multimodal input, local Whisper, MCP with 40+ tools, encrypted PostgreSQL, deterministic guardrails.  
+  *(Stack: Python, MCP, Hermes Agent, Whisper, PostgreSQL, Redis, Docker, OCI)*
+
+- 🛡️ **K.Compliance V4** — GRC/LGPD platform for the public sector, in active validation.  
+  *(Stack: React, Node.js/Express, Prisma, PostgreSQL, MinIO, Docker)*
+
+- 📊 **SolData** — Published B2B institutional platform with Schema.org structured data and `llms.txt`.  
+  *(Stack: Next.js 16, Tailwind CSS v4, Framer Motion, Docker)*
 
 ---
 
