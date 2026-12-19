@@ -61,9 +61,6 @@ I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in m
 - 💬 **Conversational Personal Finance AI Assistant** — Personal project in active use: multimodal input, local Whisper, MCP with 40+ tools, encrypted PostgreSQL, deterministic guardrails.  
   *(Stack: Python, MCP, Hermes Agent, Whisper, PostgreSQL, Redis, Docker, OCI)*
 
-- 🛡️ **K.Compliance V4** — GRC/LGPD platform for the public sector, in active validation.  
-  *(Stack: React, Node.js/Express, Prisma, PostgreSQL, MinIO, Docker)*
-
 - 📊 **SolData** — Published B2B institutional platform with Schema.org structured data and `llms.txt`.  
   *(Stack: Next.js 16, Tailwind CSS v4, Framer Motion, Docker)*
 
