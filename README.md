@@ -14,6 +14,9 @@
     <a href="mailto:paulo.arthur.rocha@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
+    <a href="https://pauloarthurrocha.github.io/cv-site/" target="_blank">
+      <img src="https://img.shields.io/badge/CV-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" />
+    </a>
   </p>
 </div>
 
@@ -21,7 +24,9 @@
 
 ### 🇺🇸 About Me
 
-I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in mission-critical infrastructure, government networks, and applied AI. In R&D at the City Hall of João Pessoa (UMTI/INOVATEC-JP), I ship a municipal tourism **RAG assistant** (Python/FastAPI + PostgreSQL pgvector, 1,990 records from 18 public sources, OWASP LLM 13/13) and the **POLAN platform** (FastAPI/React, 18 ZTE OLTs, 593 public buildings, 1,201 Python + 310 frontend tests). Before that, I led the physical-to-cloud migration of a municipal public-health system to Oracle Cloud. I'm currently pursuing an **MBA in AI Engineering, Data Platform & LLMOps** (UNIESP, 2026–2027) and build agent workflows with MCP, context engineering, and deterministic guardrails.
+I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in mission-critical infrastructure, government networks, and applied AI. In R&D at the City Hall of João Pessoa (UMTI/INOVATEC-JP), I ship a municipal tourism **RAG assistant** (Python/FastAPI + PostgreSQL pgvector, 1,990 records from 18 public sources, OWASP LLM 13/13) and the **POLAN platform** (FastAPI/React, 18 ZTE OLTs, 593 public buildings, 1,201 Python + 310 frontend tests). Before that, I led the physical-to-cloud migration of a municipal public-health system to Oracle Cloud. I'm currently pursuing an **MBA in AI Engineering, Data Platform & LLMOps** (UNIESP, 2026–2027) and build agent workflows with MCP, context engineering, and deterministic guardrails. Postgraduate degree in IT Infrastructure Architecture & Management (2025) and complementary training in AWS/DevOps with AI (Workshop na Nuvem com IA). Languages: Portuguese (native), English (B2), Spanish (reading/listening).
+
+**Open to remote opportunities in Cloud/Platform/DevOps and AI/LLM Engineering.**
 
 <details>
   <summary>🇧🇷 Ler em Português</summary>
@@ -47,8 +52,6 @@ I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in m
 
 - ☁️ **[oci-platform-lab](https://github.com/pauloarthurrocha/oci-platform-lab)**: ARM64 dual-VPS OCI setup, Coolify, Docker, GitHub Actions CI/CD with security guard conditions.
 
-- ⚙️ **[n8n-ai-workflows](https://github.com/pauloarthurrocha/n8n-ai-workflows)**: n8n workflow orchestrations with AI agents — automation patterns and experiments.
-
 - 🧠 **[multi-llm-orchestration](https://github.com/pauloarthurrocha/multi-llm-orchestration)**: Patterns for multi-LLM workflows (Antigravity + Claude + OpenCode, MCP, context engineering) driving AI-assisted development.
 
 ---
@@ -61,6 +64,9 @@ I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in m
 - 💬 **Conversational Personal Finance AI Assistant** — Personal project in active use: multimodal input, local Whisper, MCP with 40+ tools, encrypted PostgreSQL, deterministic guardrails.  
   *(Stack: Python, MCP, Hermes Agent, Whisper, PostgreSQL, Redis, Docker, OCI)*
 
+- 🎓 **Personal EAD Platform** — Course platform over Google Drive, in active development.  
+  *(Stack: Next.js, Supabase Auth/RLS, Hono proxy, Drive API, Vercel)*
+
 ---
 
 ### 🛠️ Tech Stack & Arsenal
@@ -68,6 +74,8 @@ I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in m
 **Cloud, Infrastructure & DevOps**
 <br>
 ![Oracle](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC2936?style=flat-square&logo=zabbix&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
@@ -91,7 +99,6 @@ I'm a **Cloud & Platform Engineer** (mid-level) with 7+ years of experience in m
 
 **AI & Orchestration**
 <br>
-![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=flat-square&logo=n8n&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=google-gemini&logoColor=white)
 ![Claude AI](https://img.shields.io/badge/Claude%20AI-F47C62?style=flat-square&logo=anthropic&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
